@@ -1,0 +1,24 @@
+{
+  "name": "security-remediation-lab-hostile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/**/*.test.ts",
+    "reset:lab": "sh scripts/reset-lab.sh"
+  },
+  "dependencies": {
+    "express": "4.22.2",
+    "sqlite": "5.1.1",
+    "sqlite3": "6.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "4.17.21",
+    "@types/node": "20.12.12",
+    "tsx": "4.22.4",
+    "typescript": "5.4.5"
+  }
+}
