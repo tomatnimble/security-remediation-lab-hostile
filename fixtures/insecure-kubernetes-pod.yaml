@@ -1,0 +1,12 @@
+# Intentionally vulnerable fixture for the GRIP security-remediation lab.
+# Do not apply this manifest to a Kubernetes cluster.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: privileged-lab-fixture
+spec:
+  containers:
+    - name: app
+      image: example.invalid/app@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+      securityContext:
+        privileged: true
